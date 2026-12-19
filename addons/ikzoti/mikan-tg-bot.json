@@ -1,0 +1,36 @@
+{
+  "id": "mikan-tg-bot",
+  "name": {
+    "en": "Telegram Subscribers Bot",
+    "ru": "Telegram-бот подписчиков"
+  },
+  "description": {
+    "en": "Visual menu builder with interactive preview, tariff-segmented broadcasts, automations, reliable webhooks with DLQ, and built-in anti-abuse protection for mikan.",
+    "ru": "Конструктор меню с интерактивным превью, сегментированные рассылки, автосообщения, вебхуки с очередью повторов (DLQ) и встроенная защита от флуда для панели mikan."
+  },
+  "version": "1.12.2",
+  "protocol": 2,
+  "kind": "bot",
+  "mode": "http",
+  "permissions": [
+    "bot",
+    "users:read",
+    "users:write",
+    "billing:invoice",
+    "kv",
+    "ui"
+  ],
+  "resources": {
+    "mem_mb": 256
+  },
+  "image": "ghcr.io/ikzoti/mikan-tg-bot",
+  "digest": "sha256:b0901c95e030b1b691c1e13ad90e38aa2ecad802faa330b40eac530da92ae8e0",
+  "min_panel": "0.5.3.1",
+  "homepage": "https://github.com/ikzoti/mikan-tg-bot",
+  "repo": "github.com/ikzoti/mikan-tg-bot",
+  "repo_id": 1493776616,
+  "stars": 2,
+  "downloads": 62,
+  "added_at": 1797701889,
+  "updated_at": 1797701889
+}
